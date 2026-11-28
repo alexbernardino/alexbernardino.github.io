@@ -7,11 +7,19 @@ permalink: /resources/
 
 # Machine Learning
 
-## Interactive demos
+## Interactive demos and quizzes
 
 - <a href="https://alexbernardino.github.io/knn-interactive/" target="_blank" rel="noopener noreferrer">K Nearest Neighbour interactive demo</a>, <a href="https://alexbernardino.github.io/knn-quiz/" target="_blank" rel="noopener noreferrer">K Nearest Neighbour quiz</a>
-
 - <a href="https://alexbernardino.github.io/regression-interactive/" target="_blank" rel="noopener noreferrer">Regression interactive demo</a>, <a href="https://alexbernardino.github.io/regression-quiz/" target="_blank" rel="noopener noreferrer">Regression quiz</a>
+- <a href="https://alexbernardino.github.io/regularization-quiz/" target="_blank" rel="noopener noreferrer">Regularization quiz</a>
+- <a href="https://alexbernardino.github.io/optimization-interactive/" target="_blank" rel="noopener noreferrer">Optimization interactive demo</a>, <a href="https://alexbernardino.github.io/optimization-quiz/" target="_blank" rel="noopener noreferrer">Optimization quiz</a>
+- <a href="https://alexbernardino.github.io/evaluation-interactive/" target="_blank" rel="noopener noreferrer">Evaluation interactive demo</a>, <a href="https://alexbernardino.github.io/evaluation-quiz/" target="_blank" rel="noopener noreferrer">Evaluation quiz</a>
+- <a href="https://alexbernardino.github.io/mlp-quiz/" target="_blank" rel="noopener noreferrer">MLP quiz</a>
+- <a href="https://alexbernardino.github.io/cnn-transformer-quiz/" target="_blank" rel="noopener noreferrer">CNN and Transformer quiz</a>
+- <a href="https://alexbernardino.github.io/bayes-quiz/" target="_blank" rel="noopener noreferrer">Statistical Classification quiz</a>
+- <a href="https://alexbernardino.github.io/linear-classifiers-quiz/" target="_blank" rel="noopener noreferrer">Linear Classifiers quiz</a>
+- <a href="https://alexbernardino.github.io/svm-quiz/" target="_blank" rel="noopener noreferrer">SVM quiz</a>
+- <a href="https://alexbernardino.github.io/trees-quiz/" target="_blank" rel="noopener noreferrer">Decision Trees and Random Forests quiz</a>
 
 ---
 
